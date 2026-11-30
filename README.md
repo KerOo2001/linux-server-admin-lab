@@ -1,25 +1,29 @@
 # Linux Server Administration Lab
 
-Hands-on Linux system administration labs documenting my practical learning journey with Red Hat Enterprise Linux and preparation for the RHCSA certification.
+Hands-on Linux system administration labs documenting my practical learning journey with Red Hat Enterprise Linux (RHEL) and preparation for the RHCSA certification.
 
 ## Lab Environment
 
 - Red Hat Enterprise Linux 9.8
 - VMware Workstation
+- Windows 11
 - Bash Scripting
 - Git and GitHub
 - OpenSSH and MobaXterm
-- Windows 11
+- Apache HTTP Server
 
 ## Current Progress
 
-| Course | Status |
+| Course / Chapter | Status |
 |---|---|
-| RH124 - Red Hat System Administration I | Completed |
-| RH134 - Red Hat System Administration II | In Progress |
-| RH134 CH01 - Bash Scripting | Practiced |
-| RH134 CH02 - Scheduling Future Tasks | In Progress |
-| RHCSA Certification | Preparing |
+| RH124 - Red Hat System Administration I | ✅ Completed |
+| RH134 - Red Hat System Administration II | 🟡 In Progress |
+| RH134 CH01 - Bash Scripting | ✅ Practiced |
+| RH134 CH02 - Scheduling Future Tasks | ✅ Completed |
+| RH134 CH03 - Tuning System Performance | ✅ Completed |
+| RH134 CH04 - Controlling Access with ACLs | ✅ Completed |
+| RH134 CH05 - Managing SELinux Security | 🟡 In Progress |
+| RHCSA Certification | 🎯 Preparing |
 
 ## RH124 - System Administration I
 
@@ -35,10 +39,17 @@ Hands-on Linux system administration labs documenting my practical learning jour
 
 ## RH134 - System Administration II
 
-- [CH01: Bash Scripting](labs/rh134/ch01-bash-scripting/)
-- [CH02: Scheduling Future Tasks](labs/rh134/ch02-scheduling-future-tasks/)
+| Chapter | Lab Documentation | Status |
+|---|---|---|
+| CH01 | [Bash Scripting](labs/rh134/ch01-bash-scripting/) | Practiced |
+| CH02 | [Scheduling Future Tasks](labs/rh134/ch02-scheduling-future-tasks/) | Completed |
+| CH03 | [Tuning System Performance](labs/rh134/ch03-tuning-system-performance/) | Completed |
+| CH04 | [Controlling Access with ACLs](labs/rh134/ch04-controlling-access-with-acls/) | Completed |
+| CH05 | [Managing SELinux Security](labs/rh134/ch05-managing-selinux-security/) | In Progress |
 
 ## Technical Skills
+
+### Linux System Administration
 
 - Linux filesystem and permission management
 - User and group administration
@@ -47,9 +58,54 @@ Hands-on Linux system administration labs documenting my practical learning jour
 - Network configuration
 - Software package management
 - System logging
+
+### Automation and Performance
+
 - Bash scripting
-- Task scheduling and automation
+- Cron and Anacron
+- Scheduled tasks using at
+- Systemd timers
+- Systemd temporary files
+- System performance tuning using TuneD
+- Custom TuneD profiles
+- Process priority management using nice and renice
+
+### Security and Access Management
+
+- Standard Linux permissions
+- SUID, SGID, and Sticky Bit
+- Access Control Lists (ACLs)
+- Default ACLs and permission inheritance
+- SELinux operating modes
+- SELinux file and process contexts
+- Persistent SELinux file context rules
+- SELinux AVC denial troubleshooting
+
+### Web Server Administration
+
+- Apache HTTP Server configuration
+- Custom DocumentRoot configuration
+- HTTP response testing using curl
+- Troubleshooting HTTP 403 Forbidden
+- Configuration validation
+- Configuration backup and rollback
+
+### Development Tools
+
 - Git version control
+- GitHub repository management
+- Technical documentation
+- Virtualized lab environments
+
+## Practical Troubleshooting Scenarios
+
+- Managing Linux permissions and access control
+- Automating recurring system administration tasks
+- Managing system performance and process priorities
+- Configuring persistent SELinux file contexts
+- Diagnosing Apache access failures caused by SELinux
+- Analyzing SELinux AVC audit logs
+- Restoring service configurations after testing
 
 ## Learning Workflow
 
@@ -58,3 +114,9 @@ Requirements → Analysis → Implementation → Validation → Troubleshooting 
 ## Project Objective
 
 Develop practical Linux system administration skills through hands-on labs, troubleshooting scenarios, automation scripts, and technical documentation.
+
+This repository serves as a practical portfolio documenting my progress toward the RHCSA certification and a career in Linux System Administration and DevOps.
+
+## Last Updated
+
+November 30, 2026
