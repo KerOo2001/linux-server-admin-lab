@@ -1,74 +1,62 @@
-# Linux Server Administration Lab
+# Linux System Administration Lab
 
-Hands-on Linux system administration labs documenting my practical learning journey with Red Hat Enterprise Linux (RHEL) and preparation for the RHCSA certification.
+![RHEL](https://img.shields.io/badge/RHEL-9.8-EE0000?logo=redhat)
+![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?logo=gnubash)
+![VMware](https://img.shields.io/badge/VMware-Workstation-607078?logo=vmware)
+![RHCSA](https://img.shields.io/badge/RHCSA-In_Preparation-orange)
 
-## Lab Environment
+A hands-on Linux system administration portfolio focused on infrastructure management, automation, security, storage, and practical troubleshooting using Red Hat Enterprise Linux.
 
-- Red Hat Enterprise Linux 9.8
-- VMware Workstation
-- Windows 11
-- Bash Scripting
-- Git and GitHub
-- OpenSSH and MobaXterm
-- Apache HTTP Server
+This repository documents my technical development toward Linux System Administration and DevOps roles while preparing for the RHCSA certification.
 
-## Current Progress
+## Featured Projects
 
-| Course / Chapter | Status |
-|---|---|
-| RH124 - Red Hat System Administration I | ✅ Completed |
-| RH134 - Red Hat System Administration II | 🟡 In Progress |
-| RH134 CH01 - Bash Scripting | ✅ Practiced |
-| RH134 CH02 - Scheduling Future Tasks | ✅ Completed |
-| RH134 CH03 - Tuning System Performance | ✅ Completed |
-| RH134 CH04 - Controlling Access with ACLs | ✅ Completed |
-| RH134 CH05 - Managing SELinux Security | 🟡 In Progress |
-| RHCSA Certification | 🎯 Preparing |
-
-## RH124 - System Administration I
-
-- [CH01–CH06: Linux Foundations](labs/rh124/ch01-ch06-foundations-lab.md)
-- [CH07–CH08: Access and Process Management](labs/rh124/ch07-ch08-access-processes-lab.md)
-- [CH09: Services and Daemons](labs/rh124/ch09-services-daemons-lab.md)
-- [CH10: Configuring and Securing SSH](labs/rh124/ch10-ssh-lab.md)
-- [CH11: System Logging](labs/rh124/ch11-logging-lab.md)
-- [CH12: Networking](labs/rh124/ch12-networking-lab.md)
-- [CH13: Archiving and Transferring Files](labs/rh124/ch13-archiving-transferring-files-lab.md)
-- [CH14: Software Package Management](labs/rh124/ch14-software-packages-lab.md)
-- [Local Users and Groups](users-groups.md)
-
-## RH134 - System Administration II
-
-| Chapter | Lab Documentation | Status |
+| Project | Technologies | Description |
 |---|---|---|
-| CH01 | [Bash Scripting](labs/rh134/ch01-bash-scripting/) | Practiced |
-| CH02 | [Scheduling Future Tasks](labs/rh134/ch02-scheduling-future-tasks/) | Completed |
-| CH03 | [Tuning System Performance](labs/rh134/ch03-tuning-system-performance/) | Completed |
-| CH04 | [Controlling Access with ACLs](labs/rh134/ch04-controlling-access-with-acls/) | Completed |
-| CH05 | [Managing SELinux Security](labs/rh134/ch05-managing-selinux-security/) | In Progress |
+| [Storage Health Check](labs/rh134/ch06-managing-basic-storage/) | Bash, AWK, XFS, EXT4 | Filesystem monitoring, swap inspection, fstab validation, and disk usage alerts |
+| [Server Monitoring Scripts](labs/rh134/ch01-bash-scripting/) | Bash, systemd | System reporting and service availability checks |
+| [Task Scheduling and Automation](labs/rh134/ch02-scheduling-future-tasks/) | Cron, Anacron, systemd | Scheduled system administration and monitoring tasks |
+| [System Performance Tuning](labs/rh134/ch03-tuning-system-performance/) | TuneD, Linux | System performance management and custom tuning profiles |
+| [Access Control Management](labs/rh134/ch04-controlling-access-with-acls/) | ACLs, Linux Permissions | Granular filesystem access control and permission inheritance |
+| [SELinux Security Lab](labs/rh134/ch05-managing-selinux-security/) | SELinux, Apache | Persistent security contexts and access denial troubleshooting |
 
 ## Technical Skills
 
 ### Linux System Administration
 
-- Linux filesystem and permission management
-- User and group administration
+- User and group management
+- Filesystem permissions and ownership
 - Process and service management
-- SSH administration and troubleshooting
+- Systemd service administration
+- SSH configuration and troubleshooting
 - Network configuration
 - Software package management
-- System logging
+- System logging and diagnostics
+- File archiving and transfer
+
+### Storage Management
+
+- GPT and MBR partition management
+- XFS, EXT4, and VFAT filesystems
+- Persistent filesystem mounting using UUIDs
+- Fstab configuration and validation
+- Swap partitions and swap files
+- Swap priority management
+- Filesystem usage monitoring
+- Storage troubleshooting
 
 ### Automation and Performance
 
 - Bash scripting
+- AWK-based text processing
+- Conditional statements and loops
+- Exit status handling
+- Automated service monitoring
+- Disk usage threshold alerts
 - Cron and Anacron
-- Scheduled tasks using at
-- Systemd timers
-- Systemd temporary files
-- System performance tuning using TuneD
-- Custom TuneD profiles
-- Process priority management using nice and renice
+- Systemd timers and temporary files
+- TuneD performance profiles
+- Process priority management
 
 ### Security and Access Management
 
@@ -78,45 +66,91 @@ Hands-on Linux system administration labs documenting my practical learning jour
 - Default ACLs and permission inheritance
 - SELinux operating modes
 - SELinux file and process contexts
-- Persistent SELinux file context rules
-- SELinux AVC denial troubleshooting
+- Persistent SELinux context rules
+- AVC denial troubleshooting
 
 ### Web Server Administration
 
 - Apache HTTP Server configuration
 - Custom DocumentRoot configuration
 - HTTP response testing using curl
-- Troubleshooting HTTP 403 Forbidden
+- HTTP 403 troubleshooting
 - Configuration validation
 - Configuration backup and rollback
 
-### Development Tools
+## Learning Progress
 
-- Git version control
-- GitHub repository management
-- Technical documentation
-- Virtualized lab environments
+| Course | Status |
+|---|---|
+| RH124 - Red Hat System Administration I | Completed |
+| RH134 - Red Hat System Administration II | In Progress |
+| RHCSA Certification | Preparing |
+
+## RH124 - System Administration I
+
+| Chapter | Lab Documentation |
+|---|---|
+| CH01–CH06 | [Linux Foundations](labs/rh124/ch01-ch06-foundations-lab.md) |
+| CH07–CH08 | [Access and Process Management](labs/rh124/ch07-ch08-access-processes-lab.md) |
+| CH09 | [Services and Daemons](labs/rh124/ch09-services-daemons-lab.md) |
+| CH10 | [Configuring and Securing SSH](labs/rh124/ch10-ssh-lab.md) |
+| CH11 | [System Logging](labs/rh124/ch11-logging-lab.md) |
+| CH12 | [Networking](labs/rh124/ch12-networking-lab.md) |
+| CH13 | [Archiving and Transferring Files](labs/rh124/ch13-archiving-transferring-files-lab.md) |
+| CH14 | [Software Package Management](labs/rh124/ch14-software-packages-lab.md) |
+| Additional Lab | [Local Users and Groups](users-groups.md) |
+
+## RH134 - System Administration II
+
+| Chapter | Lab Documentation | Status |
+|---|---|---|
+| CH01 | [Bash Scripting](labs/rh134/ch01-bash-scripting/) | Practiced |
+| CH02 | [Scheduling Future Tasks](labs/rh134/ch02-scheduling-future-tasks/) | Completed |
+| CH03 | [Tuning System Performance](labs/rh134/ch03-tuning-system-performance/) | Completed |
+| CH04 | [Controlling Access with ACLs](labs/rh134/ch04-controlling-access-with-acls/) | Completed |
+| CH05 | [Managing SELinux Security](labs/rh134/ch05-managing-selinux-security/) | Practiced |
+| CH06 | [Managing Basic Storage](labs/rh134/ch06-managing-basic-storage/) | Completed |
 
 ## Practical Troubleshooting Scenarios
 
-- Managing Linux permissions and access control
-- Automating recurring system administration tasks
-- Managing system performance and process priorities
-- Configuring persistent SELinux file contexts
-- Diagnosing Apache access failures caused by SELinux
-- Analyzing SELinux AVC audit logs
-- Restoring service configurations after testing
+- Diagnosing missing filesystem mounts.
+- Validating persistent storage configurations after reboot.
+- Monitoring filesystem usage and generating alerts.
+- Verifying active swap configurations and priorities.
+- Troubleshooting Linux permissions and access control.
+- Diagnosing Apache HTTP 403 errors caused by SELinux.
+- Analyzing SELinux AVC audit logs.
+- Managing system performance and process priorities.
+- Restoring service configurations after testing.
 
-## Learning Workflow
+## Lab Environment
+
+| Component | Technology |
+|---|---|
+| Operating System | Red Hat Enterprise Linux 9.8 |
+| Hypervisor | VMware Workstation |
+| Host Operating System | Windows 11 |
+| Shell | Bash |
+| Remote Administration | OpenSSH, MobaXterm |
+| Web Server | Apache HTTP Server |
+| Version Control | Git and GitHub |
+| Documentation | Markdown |
+
+## Learning Methodology
 
 Requirements → Analysis → Implementation → Validation → Troubleshooting → Documentation
 
-## Project Objective
+Each lab focuses on practical implementation, configuration validation, troubleshooting, and technical documentation.
 
-Develop practical Linux system administration skills through hands-on labs, troubleshooting scenarios, automation scripts, and technical documentation.
+The scripts and configurations in this repository are developed and tested in a virtualized learning environment and are not presented as production-ready solutions.
 
-This repository serves as a practical portfolio documenting my progress toward the RHCSA certification and a career in Linux System Administration and DevOps.
+## Career Focus
+
+- Linux System Administration
+- Infrastructure and Technical Support
+- IT Automation
+- DevOps Engineering
 
 ## Last Updated
 
-November 30, 2026
+December 23, 2026
