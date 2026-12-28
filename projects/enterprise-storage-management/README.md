@@ -1,0 +1,50 @@
+# Enterprise Linux Storage Management & Automation
+
+## Overview
+
+A Linux storage monitoring and automation project
+implemented on Red Hat Enterprise Linux 9.
+
+## Features
+
+- Filesystem capacity monitoring.
+- Swap usage reporting.
+- Fstab configuration verification.
+- LVM inventory (PV, VG, and LV).
+- Filesystem usage alerts at 80%.
+- VG free capacity alerts below 15%.
+- Automated hourly checks using systemd timers.
+- Centralized logging through journald.
+- Bash strict mode for failure detection.
+
+## Project Structure
+
+- storage-health.sh
+- storage-health.service
+- storage-health.timer
+
+## Validation Results
+
+- Bash syntax validation: Passed.
+- Manual execution: Passed.
+- Systemd service execution: Passed.
+- Timer activation: Passed.
+- Journal logging: Passed.
+- Exit status: 0.
+
+## Findings
+
+- All monitored filesystems are below 80% usage.
+- rhel VG: 0% unallocated capacity.
+- vg_company VG: 13.27% unallocated capacity.
+- Fstab: 0 errors and 7 warnings.
+
+## Limitations
+
+- Alerts are recorded locally in the system journal.
+- External notifications are not configured.
+- Scheduled execution has not yet been observed.
+
+## Technologies
+
+RHEL 9 | Bash | LVM | XFS | EXT4 | systemd | Git

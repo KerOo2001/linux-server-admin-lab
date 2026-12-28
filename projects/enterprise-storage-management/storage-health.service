@@ -1,0 +1,6 @@
+[Unit]
+Description=Storage Health Monitoring
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/storage-health.sh

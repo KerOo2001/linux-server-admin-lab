@@ -3,16 +3,17 @@
 ![RHEL](https://img.shields.io/badge/RHEL-9.8-EE0000?logo=redhat)
 ![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?logo=gnubash)
 ![VMware](https://img.shields.io/badge/VMware-Workstation-607078?logo=vmware)
-![RHCSA](https://img.shields.io/badge/RHCSA-In_Preparation-orange)
+![RHCSA](https://img.shields.io/badge/RHCSA-Skills_Development-orange)
 
 A hands-on Linux system administration portfolio focused on infrastructure management, automation, security, storage, and practical troubleshooting using Red Hat Enterprise Linux.
 
-This repository documents my technical development toward Linux System Administration and DevOps roles while preparing for the RHCSA certification.
+This repository documents my technical development toward Linux System Administration and DevOps roles while developing skills aligned with RHCSA exam objectives.
 
 ## Featured Projects
 
 | Project | Technologies | Description |
 |---|---|---|
+| [Enterprise Storage Management & Automation](projects/enterprise-storage-management/) | Bash, AWK, LVM, systemd | Automated storage monitoring, capacity alerts, and journal logging |
 | [Storage Health Check](labs/rh134/ch06-managing-basic-storage/) | Bash, AWK, XFS, EXT4 | Filesystem monitoring, swap inspection, fstab validation, and disk usage alerts |
 | [Server Monitoring Scripts](labs/rh134/ch01-bash-scripting/) | Bash, systemd | System reporting and service availability checks |
 | [Task Scheduling and Automation](labs/rh134/ch02-scheduling-future-tasks/) | Cron, Anacron, systemd | Scheduled system administration and monitoring tasks |
@@ -35,6 +36,13 @@ This repository documents my technical development toward Linux System Administr
 - File archiving and transfer
 
 ### Storage Management
+
+- Logical Volume Management (LVM)
+- Physical and logical volume administration
+- Volume group capacity management
+- XFS and EXT4 filesystem resizing
+- LVM-based swap management
+- Automated LVM capacity monitoring
 
 - GPT and MBR partition management
 - XFS, EXT4, and VFAT filesystems
@@ -84,7 +92,7 @@ This repository documents my technical development toward Linux System Administr
 |---|---|
 | RH124 - Red Hat System Administration I | Completed |
 | RH134 - Red Hat System Administration II | In Progress |
-| RHCSA Certification | Preparing |
+| RHCSA Exam Objectives | In Progress |
 
 ## RH124 - System Administration I
 
@@ -110,6 +118,7 @@ This repository documents my technical development toward Linux System Administr
 | CH04 | [Controlling Access with ACLs](labs/rh134/ch04-controlling-access-with-acls/) | Completed |
 | CH05 | [Managing SELinux Security](labs/rh134/ch05-managing-selinux-security/) | Practiced |
 | CH06 | [Managing Basic Storage](labs/rh134/ch06-managing-basic-storage/) | Completed |
+| CH07 | [Managing Logical Volumes](labs/rh134/ch07-managing-logical-volumes/) | Completed |
 
 ## Practical Troubleshooting Scenarios
 
@@ -122,6 +131,12 @@ This repository documents my technical development toward Linux System Administr
 - Analyzing SELinux AVC audit logs.
 - Managing system performance and process priorities.
 - Restoring service configurations after testing.
+
+## Integrated Projects
+
+- [Enterprise Linux Storage Management & Automation](projects/enterprise-storage-management/)
+  - Automated storage monitoring, LVM capacity alerts, systemd timers, and journal logging.
+
 
 ## Lab Environment
 
@@ -153,4 +168,4 @@ The scripts and configurations in this repository are developed and tested in a 
 
 ## Last Updated
 
-December 23, 2026
+December 28, 2026
