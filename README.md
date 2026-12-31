@@ -9,6 +9,14 @@ A hands-on Linux system administration portfolio focused on infrastructure manag
 
 This repository documents my technical development toward Linux System Administration and DevOps roles while developing skills aligned with RHCSA exam objectives.
 
+## Start here
+
+- [Troubleshooting casebook](TROUBLESHOOTING.md): Apache/SELinux HTTP 403, an EXT4 mount failure, and LVM capacity alerts.
+- [Enterprise Storage Management & Automation](projects/enterprise-storage-management/): Bash/AWK, LVM, systemd and journald.
+- [SELinux security lab](labs/rh134/ch05-managing-selinux-security/): reproduced an access denial and verified recovery while keeping SELinux enforcing.
+
+**Environment:** RHEL 9.8 on VMware Workstation. All work is lab practice, not production experience.
+
 ## Featured Projects
 
 | Project | Technologies | Description |
@@ -168,4 +176,4 @@ The scripts and configurations in this repository are developed and tested in a 
 
 ## Last Updated
 
-December 28, 2026
+December 31, 2026
