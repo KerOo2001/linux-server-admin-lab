@@ -48,3 +48,9 @@ implemented on Red Hat Enterprise Linux 9.
 ## Technologies
 
 RHEL 9 | Bash | LVM | XFS | EXT4 | systemd | Git
+
+## Lab evidence — 28 December 2026
+
+![Original terminal capture: LVM capacity warnings, successful service execution, and next scheduled systemd timer](storage-health-validation.png)
+
+This cropped screenshot is from the actual RHEL 9.8 VMware lab. It shows VG and LV inventory, 0% and 13.27% free VG capacity warnings, the service result `success` with exit status 0, and the next scheduled timer occurrence. It does not establish that the scheduled run had already executed.
