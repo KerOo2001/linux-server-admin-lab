@@ -138,6 +138,12 @@ Successfully changed the file type from `user_home_t` to
 `httpd_sys_content_t`, then removed the custom rule and
 restored the original context.
 
+## Terminal evidence
+
+[Original command/output excerpts from 29 November 2026](TERMINAL-EVIDENCE.md) document HTTP 200, the reproduced HTTP 403, the SELinux AVC denial, and HTTP 200 after rollback.
+
+![SELinux troubleshooting transcript: original lab output excerpts, formatted for readability](selinux-terminal-evidence-2026-11-29.png)
+
 ## Key Takeaways
 
 | Command | Purpose |
@@ -159,3 +165,4 @@ Successfully configured, tested, and troubleshot SELinux file
 contexts while keeping SELinux in Enforcing mode.
 
 Lab completed on November 29, 2026.
+
