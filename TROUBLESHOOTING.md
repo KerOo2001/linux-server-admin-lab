@@ -76,4 +76,8 @@ journalctl -u storage-health.service
 
 ## Evidence
 
-These observations come from the original lab notes and project validation. Terminal screenshots can be added from the original VM; no screenshots have been fabricated.
+These observations come from original lab notes and project validation.
+
+- [SELinux command and output excerpts](labs/rh134/ch05-managing-selinux-security/TERMINAL-EVIDENCE.md), with a clearly labeled formatted transcript graphic.
+- [Storage monitoring: three original terminal screenshots](projects/enterprise-storage-management/README.md#lab-evidence--28-december-2026), including the 31 December follow-up.
+

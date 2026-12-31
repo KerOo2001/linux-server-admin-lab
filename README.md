@@ -17,6 +17,11 @@ This repository documents my technical development toward Linux System Administr
 
 **Environment:** RHEL 9.8 on VMware Workstation. All work is lab practice, not production experience.
 
+### Evidence from the labs
+
+- [Storage monitoring: three original terminal screenshots](projects/enterprise-storage-management/README.md#lab-evidence--28-december-2026) (LVM warnings, systemd timer, journal and filesystem checks).
+- [SELinux: original command/output excerpts and formatted transcript](labs/rh134/ch05-managing-selinux-security/TERMINAL-EVIDENCE.md) (HTTP 200, HTTP 403, AVC denial, rollback to HTTP 200).
+
 ## Featured Projects
 
 | Project | Technologies | Description |
@@ -177,3 +182,4 @@ The scripts and configurations in this repository are developed and tested in a 
 ## Last Updated
 
 December 31, 2026
+
