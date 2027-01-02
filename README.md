@@ -132,6 +132,7 @@ This repository documents my technical development toward Linux System Administr
 | CH05 | [Managing SELinux Security](labs/rh134/ch05-managing-selinux-security/) | Practiced |
 | CH06 | [Managing Basic Storage](labs/rh134/ch06-managing-basic-storage/) | Completed |
 | CH07 | [Managing Logical Volumes](labs/rh134/ch07-managing-logical-volumes/) | Completed |
+| CH08 | [Implementing Advanced Storage Features](labs/rh134/ch08-implementing-advanced-storage/) | Completed |
 
 ## Practical Troubleshooting Scenarios
 
@@ -148,7 +149,7 @@ This repository documents my technical development toward Linux System Administr
 ## Integrated Projects
 
 - [Enterprise Linux Storage Management & Automation](projects/enterprise-storage-management/)
-  - Automated storage monitoring, LVM capacity alerts, systemd timers, and journal logging.
+  - Automated LVM, Stratis and VDO monitoring, capacity alerts, systemd timers, and journal logging.
 
 
 ## Lab Environment
@@ -181,5 +182,4 @@ The scripts and configurations in this repository are developed and tested in a 
 
 ## Last Updated
 
-December 31, 2026
-
+January 2, 2027

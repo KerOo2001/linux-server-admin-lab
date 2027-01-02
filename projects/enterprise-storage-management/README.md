@@ -64,4 +64,28 @@ The timer was enabled and active (waiting) at 16:27 EET, with the next trigger s
 ![Current filesystem and LVM inventory](filesystem-lvm-2026-12-31.png)
 
 The live `df -hT` and `lvs` output shows `/srv/company-data` mounted as XFS on a 5 GiB LV (68 MiB used), a 2 GiB test LV and a 1 GiB swap LV. The top portion of the terminal retains 28 December's journal output, when the 10 GiB data LV was still present. The current and historical sizes are deliberately distinguished.
+## Advanced Storage Monitoring (RH134 - Chapter 08)
+
+### New Features
+- Stratis pool, filesystem, snapshot and block device monitoring.
+- Stratis service status verification.
+- VDO physical capacity monitoring.
+- VDO capacity alerts at 80% utilization.
+- Compression and deduplication status reporting.
+- Persistent mount verification.
+- Automated hourly monitoring using systemd timers.
+
+### Lab Results
+- Stratis pool capacity: 7 GiB.
+- VDO physical capacity: 5 GiB.
+- VDO logical capacity: 15 GiB.
+- VDO physical utilization: 62%.
+- Observed space savings: 93% with test data.
+- Compression and deduplication: enabled.
+- Storage monitoring service: successfully tested.
+
+### Troubleshooting
+- Corrected LVM selection syntax using segtype=vdo-pool.
+- Resolved VDO monitoring permission requirements using root privileges.
+- Verified persistent mounts without rebooting.
 
